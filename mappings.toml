@@ -25,7 +25,7 @@ match = '(?i)ai readiness'
 task = "z8znm1mxga"              # AI Readiness Program > Management > Internal Meetings
 
 [[rule]]
-match = '(?i)data lake|data foundation'
+match = '(?i)data lake|data foundation|nb emea'
 task = "z8znm1pg9x"              # Internal Projects > Data Foundation Meeting
 
 [[rule]]
