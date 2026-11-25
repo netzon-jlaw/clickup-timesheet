@@ -26,7 +26,7 @@ task = "z8znm1mxga"              # AI Readiness Program > Management > Internal 
 
 [[rule]]
 match = '(?i)data lake|data foundation'
-task = "z8znm1mxep"              # Data Foundation > Management > Internal Meetings
+task = "z8znm1pg9x"              # Internal Projects > Data Foundation Meeting
 
 [[rule]]
 match = '(?i)^orbit|field capability'
@@ -53,6 +53,10 @@ task = "z8znm1nm3g"              # Administrative work > Netzon Software Deliver
 match = '(?i)1:1.*management|management.*1:1'
 task = "z8znm1nk9t"              # Administrative work > 1:1 Netzon Management Meeting
 
+[[rule]]
+match = '(?i)career growth'
+task = "z8znm1nk9t"              # Administrative work > 1:1 Netzon Management Meeting
+
 [[focus]]
 match = '(?i)pmo integration|sdlc'
 task = "z8znm1nk9u"              # Internal Projects > Netzon SDLC Tooling
@@ -71,4 +75,4 @@ task = "z8znm1qt5t"              # AI Readiness Program > Management > Project P
 
 [[focus]]
 match = '(?i)data foundation'
-task = "z8znm1qt4z"              # Data Foundation > Management > Project Planning
+task = "z8znm1pg8h"              # Internal Projects > Data Foundation
